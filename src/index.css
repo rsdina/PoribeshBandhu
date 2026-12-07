@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --pb-primary: #246B45;
+    --pb-secondary: #3D8B5B;
+    --pb-deep: #253B2D;
+    --pb-sage: #DCEEDD;
+    --pb-cream: #F3F7ED;
+    --pb-white: #FFFFFF;
+    --pb-gold: #E7B85A;
+    --pb-muted: #68766B;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: "DM Sans", "Hind Siliguri", system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: "Plus Jakarta Sans", "Hind Siliguri", system-ui, -apple-system, sans-serif;
+  }
+
+  .font-bn {
+    font-family: "Hind Siliguri", "Plus Jakarta Sans", system-ui, sans-serif;
+  }
+
+  .font-mono-tabular {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(0, -12px, 0) rotate(4deg);
+  }
+}
+
+@keyframes floatDrift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(14px, -10px, 0) scale(1.03);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 7s cubic-bezier(0.37, 0, 0.63, 1) infinite;
+}
+
+.animate-float-drift {
+  animation: floatDrift 11s cubic-bezier(0.37, 0, 0.63, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-float-slow,
+  .animate-float-drift {
+    animation: none !important;
+  }
+}

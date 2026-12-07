@@ -1,0 +1,8 @@
+{
+  "name": "ParibeshBondhu",
+  "description": "Smart waste management platform connecting households, local waste collectors, AI waste sorting, and recycling rewards in Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
